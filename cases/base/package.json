@@ -1,0 +1,8 @@
+{
+  "name": "vp-pack-dts-base",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "vite-plus": "1.11.1"
+  }
+}

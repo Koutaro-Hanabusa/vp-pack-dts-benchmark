@@ -1,0 +1,8 @@
+case	generator	index.d.mts sha256	Vite+ notice
+base	-	-	-
+oxc	oxc	5085a6de0f0dfffb	-
+tsc-6.0.3	tsc	5085a6de0f0dfffb	-
+tsgo-7.1.1-rc	tsgo	5085a6de0f0dfffb	-
+tsgo-7.1.2	tsgo	5085a6de0f0dfffb	-
+tsrs-explicit	tsrs	5085a6de0f0dfffb	Generating declarations with bundled tsrs v7.1.0-rc.5 (experimental)
+tsrs	tsrs	5085a6de0f0dfffb	Generating declarations with bundled tsrs v7.1.0-rc.5 (experimental) because `typescript` is not installed

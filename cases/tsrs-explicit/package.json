@@ -1,0 +1,9 @@
+{
+  "name": "vp-pack-dts-tsrs-explicit",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "vite-plus": "1.11.1",
+    "typescript": "7.1.2"
+  }
+}
